@@ -36,7 +36,7 @@
         </plugins>
     </build>
 
-#### _Mark method by annotations @RequireNonNull:_
+#### _Mark a method with annotation @RequireNonNull:_
 For example: 
 ```java
 public class NonNullExample extends Something {
@@ -63,5 +63,7 @@ public class NonNullExample extends Something {
 }
 ```
 #### _Warning:_
-The processor depends on tools.jar from the Oracle Java 1.8 distribution (path: `${java.home}/../lib/tools.jar`). Before building, you need to install a link to tools.jar in the local maven repository.: 
-`mvn install:install-file -DgroupId=com.sun -DartifactId=tools -Dversion=1.8 -Dpackaging=jar -Dfile=${java.home}/../lib/tools.jar`
+The processor depends on tools.jar from the Oracle Java 1.8 distribution (path: `${java.home}/../lib/tools.jar`). Before building, you need to install a link to tools.jar in the local maven repository: 
+```
+> mvn install:install-file -DgroupId=com.sun -DartifactId=tools -Dversion=1.8 -Dpackaging=jar -Dfile=${java.home}/../lib/tools.jar
+```
